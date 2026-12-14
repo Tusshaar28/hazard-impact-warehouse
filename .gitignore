@@ -1,0 +1,20 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+
+# Local DuckDB Warehouse Files
+data/*.duckdb
+data/*.duckdb.wal
+data/*.parquet
+
+# Environment Variables
+.env
+
+# Node / React
+frontend/node_modules/
+frontend/dist/
+
+# OS / Editor
+.DS_Store
+.vscode/
